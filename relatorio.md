@@ -1,6 +1,6 @@
 # Relatório do monitor macro
 
-*Gerado automaticamente em 15/11/2026.*
+*Gerado automaticamente em 16/12/2026.*
 
 ![Painel](figures/painel.png)
 
@@ -8,46 +8,46 @@
 
 | Indicador | Valor | Referência |
 |---|---:|---:|
-| Selic efetiva (% a.a.) | 13.65 | 11/2026 |
-| IPCA 12 meses (%) | 4.63 | 10/2026 |
-| Expectativa Focus 12m (%) | 4.99 | 11/2026 |
-| Meta de inflação (%) | 3.00 | 11/2026 |
-| Hiato do produto (%) | -1.32 | 08/2026 |
-| Juro real ex-ante (% a.a.) | 8.25 | 11/2026 |
-| Regra de Taylor, r* = 5% (% a.a.) | 9.37 | 08/2026 |
-| Regra estimada, alvo (% a.a.) | 13.49 | 08/2026 |
-| Selic − regra de Taylor (p.p.) | 4.57 | 08/2026 |
+| Selic efetiva (% a.a.) | 13.65 | 12/2026 |
+| IPCA 12 meses (%) | 4.82 | 11/2026 |
+| Expectativa Focus 12m (%) | 5.48 | 12/2026 |
+| Meta de inflação (%) | 3.00 | 12/2026 |
+| Hiato do produto (%) | -1.87 | 10/2026 |
+| Juro real ex-ante (% a.a.) | 7.74 | 12/2026 |
+| Regra de Taylor, r* = 5% (% a.a.) | 9.38 | 10/2026 |
+| Regra estimada, alvo (% a.a.) | 14.30 | 10/2026 |
+| Selic − regra de Taylor (p.p.) | 4.27 | 10/2026 |
 
 ## Regra de Taylor estimada
 
-Amostra mensal 2005-12 a 2026-08.
+Amostra mensal 2005-12 a 2026-10.
 $i_t - \pi^*_t = c + \rho\,(i_{t-1} - \pi^*_t) + b\,(E_t\pi_{t+12} - \pi^*_t) + d\,\tilde y_t + \varepsilon_t$
 
 (forma linear de $i_t = \rho\, i_{t-1} + (1-\rho)[r^* + \pi^* + \phi_\pi(E\pi - \pi^*) + \phi_y \tilde y]$, com a meta passando 1 para 1 ao juro no longo prazo)
 
 | Variável | Coeficiente | Erro-padrão (HAC) | p-valor |
 |---|---:|---:|---:|
-| Constante | 0.040 | 0.068 | 0.554 |
+| Constante | 0.042 | 0.068 | 0.541 |
 | Selic defasada − meta (ρ) | 0.965 | 0.010 | 0.000 |
-| Expectativa − meta | 0.278 | 0.046 | 0.000 |
+| Expectativa − meta | 0.277 | 0.046 | 0.000 |
 | Hiato | 0.038 | 0.013 | 0.003 |
 
-R² = 0.994 · N = 249
+R² = 0.995 · N = 251
 
 **Coeficientes de longo prazo**
 
 | Parâmetro | Valor |
 |---|---:|
 | Suavização ρ | 0.965 |
-| Resposta às expectativas φπ | 7.96 |
+| Resposta às expectativas φπ | 7.86 |
 | Resposta ao hiato φy | 1.09 |
-| Juro real implícito com Eπ = meta e hiato zero, r* (% a.a.) | 1.16 |
+| Juro real implícito com Eπ = meta e hiato zero, r* (% a.a.) | 1.18 |
 
 Leitura: o juro real ex-ante implícito na regra é
 $r_t = i_t - E_t\pi = r^* + (\phi_\pi - 1)(E_t\pi - \pi^*) + \phi_y \tilde y_t$.
 O **princípio de Taylor** pede φπ > 1: quando as expectativas sobem, o BC tem de
 subir o juro nominal mais que 1 para 1, de modo que o juro **real** também suba.
-Estimado aqui: φπ = 7.96 (satisfaz o princípio no longo prazo).
+Estimado aqui: φπ = 7.86 (satisfaz o princípio no longo prazo).
 
 Cuidado na leitura: como as expectativas ficaram acima da meta na maior parte
 da amostra, φπ e r* são difíceis de separar. Um φπ alto combinado com um r*
@@ -63,9 +63,9 @@ $\pi_t = c + \beta_f E_t\pi_{t+1} + \beta_b\,\pi_{t-1} + \gamma\,\tilde y_{t-1} 
 | Variável | Coeficiente | Erro-padrão (HAC) | p-valor |
 |---|---:|---:|---:|
 | Constante | 0.931 | 0.440 | 0.034 |
-| Expectativa (βf) | 0.216 | 0.491 | 0.660 |
+| Expectativa (βf) | 0.217 | 0.490 | 0.659 |
 | Inflação defasada (βb) | 0.372 | 0.142 | 0.009 |
-| Hiato defasado (γ) | -0.023 | 0.029 | 0.416 |
+| Hiato defasado (γ) | -0.023 | 0.029 | 0.417 |
 | Δ câmbio defasado (δ) | 0.014 | 0.013 | 0.282 |
 
 R² = 0.370 · N = 83
